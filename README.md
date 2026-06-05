@@ -1,5 +1,4 @@
-# timer_management
-<!DOCTYPE html>
+# Temporizador
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
